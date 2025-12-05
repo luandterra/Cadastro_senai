@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    background-image: url(../IMAGES/fundo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.login-container {
+    width: 50%;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background-color: #fff;
+    padding: 80px 20px;
+    border-radius: 15px;
+    width: 400px;
+    text-align: center;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 15px;
+    background-color: #ddd;
+    font-size: 16px;
+}
+
+.button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.button button {
+    width: 55%;
+    padding: 15px 20px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #ff0100;;
+    color: #fff;
+}
+
+.button a {
+    width: 55%;
+    padding: 15px 20px;
+    margin: 5px 0;
+    border: none;
+    text-decoration: none;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #ff0100;;
+    color: #fff;
+}
+
+.direito {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    flex-direction: column;
+}
+
+.overlay {
+    background: rgba(255,255,255,0.9);
+    padding: 20px 40px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.direito img {
+    display: inline-block;
+    width: 400px;
+}
+
+.direito p{
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 0.5% 11%;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.overlay p {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #000;
+}

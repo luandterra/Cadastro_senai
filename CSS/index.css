@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-image: url(../IMAGES/fundo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 15%;
+}
+
+main img{
+    width: 400px;
+    margin-bottom: 1%;
+}
+
+main p{
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 0.5% 5.5%;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 1%;
+}
+
+main a{
+    background-color: #ff0100;
+    padding: 0.8% 10.5%;
+    font-size: 22px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 10px;
+}
